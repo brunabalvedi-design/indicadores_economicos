@@ -7,11 +7,11 @@ from functools import reduce
 
 st.set_page_config(
     page_title="Indicadores Macroeconômicos",
-    page_icon="📈",
+    page_icon="🗂️",
     layout="wide"
 )
 
-st.title("📈 Indicadores Macroeconômicos - BACEN")
+st.title("🗂️ Indicadores econômicos | API Banco Central do Brasil")
 
 serie_info = {
     433: 'IPCA',
