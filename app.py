@@ -7,9 +7,7 @@ from io import StringIO, BytesIO
 from functools import reduce
 
 
-# =====================================================
 # Configuração da página
-# =====================================================
 
 st.set_page_config(
     page_title="Indicadores Macroeconômicos",
@@ -17,10 +15,10 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🗂️ Indicadores econômicos | Banco Central do Brasil")
+st.title("🗂️ Indicadores econômicos")
 
 st.markdown(
-    "Consulta automática de indicadores econômicos do Banco Central."
+    "Consulta automática de dados do Banco Central do Brasil"
 )
 
 # Parâmetros
@@ -36,8 +34,7 @@ serie_info = {
     29603: 'IBC_BR_Industria',
     29604: 'IBC_BR_Industria_Ajuste_Sazonal',
     21859: 'Producao_Industrial',
-    1455: 'Varejo',
-    1: 'PTAX_USD_BRL'
+    1455: 'Varejo'    
 }
 
 col1, col2 = st.columns(2)
@@ -149,9 +146,7 @@ def carregar_dados(data_inicio, data_fim):
     return df_final
 
 
-# =====================================================
 # Botão de atualização
-# =====================================================
 
 if st.button("🔄 Atualizar Dados"):
 
